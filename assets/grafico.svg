@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="384" viewBox="0 0 880 384">
+<rect width="880" height="384" fill="#150a2e"/>
+<text x="36" y="48" font-family="sans-serif" font-size="26" font-weight="bold" fill="#f4f0ff">Jovens em Rede — protagonismo por projeto</text>
+<text x="36" y="76" font-family="sans-serif" font-size="14" fill="#b9a8e8">índice 0–100: etapas, meta, estudo e participantes (demo offline)</text>
+<text x="36" y="124" font-family="sans-serif" font-size="15" fill="#e9e2ff">Mutirão da Praça</text>
+<rect x="300" y="108" width="430" height="20" rx="10" fill="#2a1a52"/>
+<rect x="300" y="108" width="375" height="20" rx="10" fill="#8b5cf6"/>
+<text x="744" y="124" font-family="sans-serif" font-size="15" font-weight="bold" fill="#d9f99d">87.4</text>
+<text x="36" y="168" font-family="sans-serif" font-size="15" fill="#e9e2ff">Clube de Robótica</text>
+<rect x="300" y="152" width="430" height="20" rx="10" fill="#2a1a52"/>
+<rect x="300" y="152" width="335" height="20" rx="10" fill="#b6f09c"/>
+<text x="744" y="168" font-family="sans-serif" font-size="15" font-weight="bold" fill="#d9f99d">78.0</text>
+<text x="36" y="212" font-family="sans-serif" font-size="15" fill="#e9e2ff">Horta da Escola</text>
+<rect x="300" y="196" width="430" height="20" rx="10" fill="#2a1a52"/>
+<rect x="300" y="196" width="328" height="20" rx="10" fill="#b6f09c"/>
+<text x="744" y="212" font-family="sans-serif" font-size="15" font-weight="bold" fill="#d9f99d">76.3</text>
+<text x="36" y="256" font-family="sans-serif" font-size="15" fill="#e9e2ff">Time de Futsal Misto</text>
+<rect x="300" y="240" width="430" height="20" rx="10" fill="#2a1a52"/>
+<rect x="300" y="240" width="303" height="20" rx="10" fill="#b6f09c"/>
+<text x="744" y="256" font-family="sans-serif" font-size="15" font-weight="bold" fill="#d9f99d">70.6</text>
+<text x="36" y="300" font-family="sans-serif" font-size="15" fill="#e9e2ff">Círculo de Leitura</text>
+<rect x="300" y="284" width="430" height="20" rx="10" fill="#2a1a52"/>
+<rect x="300" y="284" width="195" height="20" rx="10" fill="#f472b6"/>
+<text x="744" y="300" font-family="sans-serif" font-size="15" font-weight="bold" fill="#d9f99d">45.4</text>
+<text x="36" y="344" font-family="sans-serif" font-size="15" fill="#e9e2ff">Rádio do Bairro</text>
+<rect x="300" y="328" width="430" height="20" rx="10" fill="#2a1a52"/>
+<rect x="300" y="328" width="157" height="20" rx="10" fill="#f472b6"/>
+<text x="744" y="344" font-family="sans-serif" font-size="15" font-weight="bold" fill="#d9f99d">36.7</text>
+</svg>
